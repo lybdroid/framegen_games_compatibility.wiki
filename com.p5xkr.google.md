@@ -1,5 +1,8 @@
-[페르소나5: 더 팬텀 X](https://play.google.com/store/apps/details?id=com.p5xkr.google&gl=kr)
+Application: [페르소나5: 더 팬텀 X](https://play.google.com/store/apps/details?id=com.p5xkr.google&gl=kr)
 
-movie lib is causing issues. do not enable any workaround.
+- Movie lib is causing issues. 
+- Ignore Presentation Time & setting the game's framerate to 120 FPS by editing game config is required.
 
-set the game framerate to 120fps by editing game config.
+| Version | Delayed Hook Workaround | Ignore Presentation Time | Force Surface Framerate | Force Context Workaround |
+|:-:|:-:|:-:|:-:|:-:|
+|1.0.2|❌|✅|❌|❌|
