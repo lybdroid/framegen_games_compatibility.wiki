@@ -4,5 +4,4 @@ This wiki categorizes applications by their respective package names. If you wan
 
 ## Compatibility Legend
 - ✅ Required
-- ⚠️ Not required
 - ❌ Breaks
