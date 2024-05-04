@@ -2,6 +2,6 @@ Application: [World of Tank Blitz](https://play.google.com/store/apps/details?id
 
 - Delayed hook workaround is required.
 
-| Version | Delayed Hook Workaround | Ignore Presentation Time | Force Surface Framerate | Force Context Workaround |
-|:-:|:-:|:-:|:-:|:-:|
-|10.8.0.438|✅|⚠️|⚠️|⚠️|
+| Version | Delayed Hook Workaround |
+|:-:|:-:|
+|10.8.0.438|✅|
