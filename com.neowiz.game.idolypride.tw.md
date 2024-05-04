@@ -1,3 +1,1 @@
-Application: [Idoly Pride](https://play.google.com/store/apps/details?id=com.neowiz.game.idolypride.tw)
-
-Requires force disable vulkan to work.
+[Refer to](https://github.com/lybdroid/framegen_games_compatibility/wiki/com.neowiz.game.idolypride.en)
